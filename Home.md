@@ -5,14 +5,14 @@ I mean that I don't use any frameworks or libraries. I use e.g. Web Workers, whi
 ## Controls
 ### Camera
 ```
-to zoom = scrollwheel
+to zoom = scroll
 to move (with mouse) = click and drag 
 to move (with keyboard) = wasd or arrow keys
 ```
 ### game control
 ```
 to pause = [SPACE] or [P] or click on the "Play/Pause" Button on the screen
-to freeze = [F]
+to freeze = [F] ("freeze" stops the drawing of frames and stops the game; only really useful of people that want to "debug")
 to toggle cell = click on cell
 to change MS between steps = open the console and type "game.updateMS(x)"; 
                              X being the amount of MS between Steps.
